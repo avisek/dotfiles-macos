@@ -11,6 +11,7 @@
     ./settings.nix
     ./power.nix
     ./audio.nix
+    ./downmix-renderer.nix
     ./nightshift.nix
     ./hotkeys.nix
     ./homebrew.nix

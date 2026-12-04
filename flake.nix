@@ -24,6 +24,11 @@
       url = "github:tadfisher/android-nixpkgs";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    downmix-renderer = {
+      url = "github:peqdb/macos";
+      flake = false;
+    };
   };
 
   outputs = inputs @ {
@@ -35,6 +40,7 @@
     mac-app-util,
     nix-vscode-extensions,
     android-nixpkgs,
+    downmix-renderer,
     ...
   }: {
     darwinConfigurations = {

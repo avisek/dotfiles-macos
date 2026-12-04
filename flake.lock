@@ -81,6 +81,22 @@
         "type": "github"
       }
     },
+    "downmix-renderer": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1782264758,
+        "narHash": "sha256-CSMqosVxGPMwuueVdduhGDle0mXl4pUq/k23YpiSHqU=",
+        "owner": "peqdb",
+        "repo": "macos",
+        "rev": "d3c930ed5e696ec250ae14d1da01f391d882c193",
+        "type": "github"
+      },
+      "original": {
+        "owner": "peqdb",
+        "repo": "macos",
+        "type": "github"
+      }
+    },
     "flake-compat": {
       "flake": false,
       "locked": {
@@ -367,6 +383,7 @@
     "root": {
       "inputs": {
         "android-nixpkgs": "android-nixpkgs",
+        "downmix-renderer": "downmix-renderer",
         "home-manager": "home-manager",
         "mac-app-util": "mac-app-util",
         "nix-darwin": "nix-darwin",
